@@ -49,20 +49,44 @@ _Test Image Script_
 
 >**New test image script used when a test image is taken**
 
+_Target Script; Main Script when taking an image_
 
-/etc/rts2/targetscript.py - > /home/rts2obs/git-clones/rts2solib/scripts/targetscript.py
-The main script called when taking an image
-At some point this should be changed to a simple /etc/rts2/rts2-focusing.py to be consistent with the other scripts!
-scripts/startserversremote.sh
-/etc/rts2/services - > /home/rts2obs/git-clones/rts2solib/rts2-config/services
-/etc/rts2/rts2.ini - > /home/rts2obs/git-clones/rts2solib/rts2-config/rts2.ini
-Configure rts2 like image paths, scripts to run for exposing, limits, etc
-/etc/rts2/horizon - > /home/rts2obs/git-clones/rts2solib/rts2-config/horizon
-horizon limits of the telescope
-/etc/rts2/devices - > /home/rts2obs/git-clones/rts2solib/rts2-config/devices
-Modify this to add, remove, or rename devices that rts2 will use in operation
-/etc/rts2/fitstemplate.ini - > /home/rts2obs/git-clones/rts2solib/rts2-config/fitstemplate.ini
-fits template file for rts2
+>/etc/rts2/targetscript.py - > /home/rts2obs/git-clones/rts2solib/scripts/targetscript.py
+>The main script called when taking an image
+
+>**At some point this should be changed to a simple /etc/rts2/rts2-focusing.py to be consistent with the other scripts!**
+
+_Script to start servers?_
+
+>scripts/startserversremote.sh
+
+_Not sure what this does?_
+
+>/etc/rts2/services - > /home/rts2obs/git-clones/rts2solib/rts2-config/services
+
+_Configure rts2 image paths and scripts_
+
+>/etc/rts2/rts2.ini - > /home/rts2obs/git-clones/rts2solib/rts2-config/rts2.ini
+
+>Configure rts2 like image paths, scripts to run for exposing, limits, etc
+
+_Horizon Limits of Telescope_
+
+>/etc/rts2/horizon - > /home/rts2obs/git-clones/rts2solib/rts2-config/horizon
+
+>horizon limits of the telescope
+
+_Device info_
+
+>/etc/rts2/devices - > /home/rts2obs/git-clones/rts2solib/rts2-config/devices
+
+>Modify this to add, remove, or rename devices that rts2 will use in operation
+
+_Fits template file?_
+
+>/etc/rts2/fitstemplate.ini - > /home/rts2obs/git-clones/rts2solib/rts2-config/fitstemplate.ini
+
+>fits template file for rts2
 
 
 
